@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="tl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QR Tagalog Translator</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>QR Tagalog Translator</h1>
+    </header>
+    <main>
+        <form id="translator-form">
+            <label for="input-text">Enter Text:</label>
+            <input type="text" id="input-text" required>
+            <button type="submit">Translate</button>
+        </form>
+        <section id="result-section" style="display: none;">
+            <h2>Translated Text:</h2>
+            <p id="translated-text"></p>
+            <h2>QR Code:</h2>
+            <img id="qr-code" alt="QR Code">
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2026 QR Tagalog Translator. All Rights Reserved.</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
